@@ -1,21 +1,18 @@
 # Skill 12 - React API Integration
 
-This is a React project demonstrating API integration with a public JSON API (JSONPlaceholder). It fetches posts from an endpoint, handles loading and error states, and displays results in a UI.
+This is a React project demonstrating API integration with a public JSON API (JSONPlaceholder).
 
 ## Features
 
-- Fetch API data from `https://jsonplaceholder.typicode.com/posts`
-- Display first 10 posts
-- Loading indicator
-- Error handling
+- Fetch API data from a public endpoint
+- Display posts with loading and error states
+- Clean and simple React component structure
 
 ## Available Scripts
 
-In the project directory, run:
-
 ### `npm install`
 
-Install the dependencies.
+Install dependencies.
 
 ### `npm start`
 
@@ -34,3 +31,9 @@ Skill-12-React-API-integration/
   package.json
   README.md
 ```
+
+## Technologies
+
+- React 18.2.0
+- Create React App
+
